@@ -1,0 +1,17 @@
+{
+  "repo": "instagram-profile-scraper",
+  "actor": "deepmine/instagram-profile-scraper",
+  "homepage": "https://apify.com/deepmine/instagram-profile-scraper",
+  "description": "Instagram Profile Scraper via Apify, with Python, Node.js, curl, MCP, and n8n examples.",
+  "topics": [
+    "instagram-profile-scraper",
+    "instagram-scraper",
+    "instagram-api",
+    "influencer-marketing",
+    "mcp-server",
+    "n8n-workflow",
+    "apify-actor",
+    "creator-analytics",
+    "web-scraping"
+  ]
+}

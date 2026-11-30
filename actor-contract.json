@@ -1,0 +1,70 @@
+{
+  "actor": "deepmine/instagram-profile-scraper",
+  "verifiedOnUtc": "2026-11-30",
+  "defaultBuild": "0.8.61",
+  "inputFields": [
+    "usernames",
+    "includeLatestPosts",
+    "includeReels"
+  ],
+  "outputFields": {
+    "username": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "fullName": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "profileUrl": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "biography": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "followersCount": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "postsCount": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "isVerified": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    }
+  },
+  "pricingEffectiveSince": "2026-10-20T17:08:42.000Z",
+  "events": [
+    {
+      "key": "apify-default-dataset-item",
+      "name": "Profile",
+      "description": "One Instagram profile from your list, with its bio, links, followers, posts, engagement, latest posts and Reels views, plus category and email when the profile shows them.",
+      "usdPerEvent": {
+        "FREE": "0.00109",
+        "BRONZE": "0.00099",
+        "SILVER": "0.00089",
+        "GOLD": "0.00049",
+        "PLATINUM": "0.00049",
+        "DIAMOND": "0.00049"
+      }
+    }
+  ]
+}
