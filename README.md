@@ -9,13 +9,67 @@ Fetch public Instagram profile information, including bios, links, and follower 
 >
 > **Running 100k+ rows a month?** Email [enterprise@preternix.com](mailto:enterprise@preternix.com) for a free 1,000-row side-by-side test and a Business plan cost projection.
 
-Try it with your `APIFY_TOKEN` set. The run stops at $0.05:
+## Copy-paste quickstart
+
+Each snippet runs [Instagram Profile Scraper](https://apify.com/deepmine/instagram-profile-scraper) by its permanent Actor ID, `1KZWzXLQKCUEM7zyC`, which stays the same even if the Actor is renamed. `maxTotalChargeUsd` stops the run at $0.05, well above what this small test costs at the price above.
+
+Copy your `APIFY_TOKEN` from the [Apify integrations settings](https://console.apify.com/settings/integrations) first.
+
+**Python** (`pip install "apify-client>=3"`)
+
+```python
+import os
+from decimal import Decimal
+
+from apify_client import ApifyClient
+
+client = ApifyClient(os.environ["APIFY_TOKEN"])
+run = client.actor("1KZWzXLQKCUEM7zyC").call(  # Instagram Profile Scraper
+    run_input={
+        "usernames": ["nasa"],
+        "includeLatestPosts": False,
+        "includeReels": False,
+    },
+    max_total_charge_usd=Decimal("0.05"),
+)
+for item in client.dataset(run.default_dataset_id).iterate_items():
+    print(item)
+```
+
+**Node.js or TypeScript** (`npm install apify-client`, save as `quickstart.mjs` or `quickstart.ts`)
+
+```typescript
+import { ApifyClient } from 'apify-client';
+
+const client = new ApifyClient({ token: process.env.APIFY_TOKEN });
+const run = await client.actor('1KZWzXLQKCUEM7zyC').call( // Instagram Profile Scraper
+  {
+    usernames: ['nasa'],
+    includeLatestPosts: false,
+    includeReels: false,
+  },
+  { maxTotalChargeUsd: 0.05 },
+);
+const { items } = await client.dataset(run.defaultDatasetId).listItems();
+console.log(items);
+```
+
+**cURL** (waits for the run, then prints the dataset as JSON)
 
 ```bash
-curl -s -X POST "https://api.apify.com/v2/acts/deepmine~instagram-profile-scraper/run-sync-get-dataset-items?maxTotalChargeUsd=0.05" \
-  -H "Authorization: Bearer $APIFY_TOKEN" -H "Content-Type: application/json" \
-  -d '{"usernames":["nasa","natgeo"],"includeLatestPosts":false}'
+curl -sS -X POST "https://api.apify.com/v2/acts/1KZWzXLQKCUEM7zyC/run-sync-get-dataset-items?maxTotalChargeUsd=0.05" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"usernames":["nasa"],"includeLatestPosts":false,"includeReels":false}'
 ```
+
+Ready inputs in [examples/presets](examples/presets), each checked against the Actor's input schema on December 15, 2026:
+
+- [`quickstart.json`](examples/presets/quickstart.json): the input above, one profile, stats only.
+- [`brand-profiles-with-posts.json`](examples/presets/brand-profiles-with-posts.json): three profiles with their latest posts.
+- [`creator-shortlist.json`](examples/presets/creator-shortlist.json): two creators with posts, reels and engagement stats.
+
+The same ID is on the Actor's **API** tab in Apify Console. The name `deepmine/instagram-profile-scraper` works too (`deepmine~instagram-profile-scraper` in REST URLs).
 
 ## Quick start
 
