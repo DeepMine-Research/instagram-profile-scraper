@@ -2,6 +2,21 @@
 
 Fetch public Instagram profile information, including bios, links, and follower counts. These examples call the hosted [Apify Actor](https://apify.com/deepmine/instagram-profile-scraper) and return its default dataset as JSON.
 
+<!-- price-sync: actor=deepmine/instagram-profile-scraper -->
+> **All-in price, checked December 15, 2026:** [Instagram Profile Scraper](https://apify.com/deepmine/instagram-profile-scraper) costs $0.59 on Free and $0.45 on Business per 1,000 profiles, profile details and engagement rate included, with no start fee.
+>
+> For comparison, `apify/instagram-profile-scraper` lists $2.60 on Free and $1.60 on Business per 1,000 profiles.
+>
+> **Running 100k+ rows a month?** Email [enterprise@preternix.com](mailto:enterprise@preternix.com) for a free 1,000-row side-by-side test and a Business plan cost projection.
+
+Try it with your `APIFY_TOKEN` set. The run stops at $0.05:
+
+```bash
+curl -s -X POST "https://api.apify.com/v2/acts/deepmine~instagram-profile-scraper/run-sync-get-dataset-items?maxTotalChargeUsd=0.05" \
+  -H "Authorization: Bearer $APIFY_TOKEN" -H "Content-Type: application/json" \
+  -d '{"usernames":["nasa","natgeo"],"includeLatestPosts":false}'
+```
+
 ## Quick start
 
 Set `APIFY_TOKEN` in your shell from your [Apify integrations settings](https://console.apify.com/settings/integrations). Run one command from the repository root. Each starts a separate, billable run.
