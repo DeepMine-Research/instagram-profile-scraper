@@ -97,7 +97,7 @@ USD per 1,000 events, checked on 2026-11-30 (UTC). Your Apify plan determines th
 
 | Event | FREE | BRONZE | SILVER | GOLD | PLATINUM | DIAMOND | When charged |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| Profile | $1.09 | $0.99 | $0.89 | $0.49 | $0.49 | $0.49 | One Instagram profile from your list, with its bio, links, followers, posts, engagement, latest posts and Reels views, plus category and email when the profile shows them. |
+| Profile | $0.59 | $0.59 | $0.52 | $0.45 | $0.45 | $0.45 | One Instagram profile from your list, with its bio, links, followers, posts, engagement, latest posts and Reels views, plus category and email when the profile shows them. |
 
 ## MCP
 
