@@ -3,7 +3,7 @@
 Fetch public Instagram profile information, including bios, links, and follower counts. These examples call the hosted [Apify Actor](https://apify.com/deepmine/instagram-profile-scraper) and return its default dataset as JSON.
 
 <!-- price-sync: actor=deepmine/instagram-profile-scraper -->
-> **All-in price, checked December 15, 2026:** [Instagram Profile Scraper](https://apify.com/deepmine/instagram-profile-scraper) costs $0.59 on Free and $0.45 on Business per 1,000 profiles, profile details and engagement rate included, with no start fee.
+> **All-in price, checked December 21, 2026:** [Instagram Profile Scraper](https://apify.com/deepmine/instagram-profile-scraper) costs $0.49 on Free and $0.45 on Business per 1,000 profiles, profile details and engagement rate included, with no start fee.
 >
 > For comparison, `apify/instagram-profile-scraper` lists $2.60 on Free and $1.60 on Business per 1,000 profiles.
 >
@@ -166,7 +166,7 @@ USD per 1,000 events, checked on 2026-11-30 (UTC). Your Apify plan determines th
 
 | Event | FREE | BRONZE | SILVER | GOLD | PLATINUM | DIAMOND | When charged |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| Profile | $0.59 | $0.59 | $0.52 | $0.45 | $0.45 | $0.45 | One Instagram profile from your list, with its bio, links, followers, posts, engagement, latest posts and Reels views, plus category and email when the profile shows them. |
+| Profile | $0.49 | $0.49 | $0.47 | $0.45 | $0.45 | $0.45 | One Instagram profile from your list, with its bio, links, followers, posts, engagement, latest posts and Reels views, plus category and email when the profile shows them. |
 
 ## MCP
 
