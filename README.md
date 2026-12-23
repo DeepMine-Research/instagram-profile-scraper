@@ -1,12 +1,31 @@
 # Instagram Profile Scraper
 
-Fetch public Instagram profile information, including bios, links, and follower counts. These examples call the hosted [Apify Actor](https://apify.com/deepmine/instagram-profile-scraper) and return its default dataset as JSON.
+## Switch from Apify's Instagram Profile Scraper in 10 seconds
+
+**From $0.45/1K Instagram profiles, all-in, $0 start, no login. 3x cheaper than the most used Instagram profile scraper on Apify.** Change one Actor ID and keep your input:
+
+```diff
+- run = client.actor("apify/instagram-profile-scraper").call(run_input=run_input)
++ run = client.actor("deepmine/instagram-profile-scraper").call(run_input=run_input)
+```
 
 <!-- price-sync: actor=deepmine/instagram-profile-scraper -->
-> **All-in price, checked December 21, 2026:** [Instagram Profile Scraper](https://apify.com/deepmine/instagram-profile-scraper) costs $0.49 on Free and $0.45 on Business per 1,000 profiles, profile details and engagement rate included, with no start fee.
->
-> For comparison, `apify/instagram-profile-scraper` lists $2.60 on Free and $1.60 on Business per 1,000 profiles.
->
+| Price per 1,000 profiles | This Actor | `apify/instagram-profile-scraper` | Cheaper |
+| --- | ---: | ---: | ---: |
+| Free | **$0.49** | $2.60 | 5x |
+| Starter | **$0.49** | $2.30 | 4x |
+| Scale | **$0.47** | $2.00 | 4x |
+| Business | **$0.45** | $1.60 | 3x |
+| Start fee | **$0** | None listed | |
+
+USD per 1,000 profiles, Apify Store list prices checked December 22, 2026. The headline is the smallest gap of the four plans, rounded down. Add-ons of the other Actor are left out. You need an Apify account and token to run it.
+
+**Input mapping:** `usernames` keeps its name, and you get one row per profile. Engagement rate, category and verified flags are in the price. Not offered: the "About this account" add-on, so leave `includeAboutSection` out.
+
+**Ready to import:** the [n8n workflow](n8n/workflow.json) and [MCP config](mcp/config.json) in this repo. More n8n, Make and MCP files are in [our templates](https://github.com/Preternix/apify-n8n-templates) and on [preternix.com](https://preternix.com/templates/).
+
+Fetch public Instagram profile information, including bios, links, and follower counts. These examples call the hosted [Apify Actor](https://apify.com/deepmine/instagram-profile-scraper) and return its default dataset as JSON.
+
 > **Running 100k+ rows a month?** Email [enterprise@preternix.com](mailto:enterprise@preternix.com) for a free 1,000-row side-by-side test and a Business plan cost projection.
 
 ## Copy-paste quickstart
@@ -164,9 +183,9 @@ Selected fields from the hosted dataset definition. Availability varies by recor
 
 ## Pricing
 
-USD per 1,000 events, checked on 2026-11-30 (UTC). Your Apify plan determines the tier. Check [current pricing](https://apify.com/deepmine/instagram-profile-scraper/pricing) before running at scale.
+USD per 1,000 events, checked December 22, 2026. Your Apify plan sets the price. Check [current pricing](https://apify.com/deepmine/instagram-profile-scraper/pricing) before running at scale.
 
-| Event | FREE | BRONZE | SILVER | GOLD | PLATINUM | DIAMOND | When charged |
+| Event | Free | Starter | Scale | Business | Platinum | Diamond | When charged |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | Profile | $0.49 | $0.49 | $0.47 | $0.45 | $0.45 | $0.45 | One Instagram profile from your list, with its bio, links, followers, posts, engagement, latest posts and Reels views, plus category and email when the profile shows them. |
 
